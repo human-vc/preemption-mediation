@@ -1,19 +1,3 @@
-# Preemption as Democratic-Accountability Deficit
-
-**Project:** How legislative nullification of voter initiatives drives state democratic decline.
-
-**Author:** Jacob Crainic
-
----
-
-## Abstract
-
-This project tests whether state legislative preemption mediates the relationship between Republican trifecta control and democratic decline at the state level. The primary empirical strategy compares voter-approved ballot initiatives that were legislatively altered (~30) against those implemented as passed (~122), using coarsened exact matching, synthetic-control meta-analysis, and wild cluster bootstrap inference. Secondary analyses include a panel controlled-direct-effect mediation model and a quasi-experimental corroboration on state supreme court preemption reversals.
-
-Full proposal: [`proposal/preemption-mediation-proposal.md`](proposal/preemption-mediation-proposal.md)
-
----
-
 ## Directory Structure
 
 ```
