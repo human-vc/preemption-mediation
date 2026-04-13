@@ -1,0 +1,59 @@
+# ── Secrets ──────────────────────────────────────────────────
+.env
+.env.*
+*.key
+credentials.json
+*secret*
+
+# ── Raw data (not committed; document sources in code/01_data_prep) ──
+data/raw/ballotpedia/*
+data/raw/lawatlas/*
+data/raw/sdi/*
+data/raw/cspp/*
+data/raw/judicial/*
+!data/raw/**/.gitkeep
+
+# ── Processed data (generated; excluded by default) ──────────
+data/processed/*
+!data/processed/.gitkeep
+
+# ── Output (large files, generated) ──────────────────────────
+output/*
+!output/.gitkeep
+
+# ── R ────────────────────────────────────────────────────────
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+renv/library/
+renv/local/
+renv/staging/
+renv/python/
+
+# ── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.coverage
+.mypy_cache/
+
+# ── OS / editor ──────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# ── LaTeX / build artifacts ──────────────────────────────────
+*.aux
+*.log
+*.toc
+*.synctex.gz
